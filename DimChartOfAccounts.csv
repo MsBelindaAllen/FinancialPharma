@@ -1,0 +1,12 @@
+AccountID,AccountNumber,AccountName,AccountType,PandLCategory
+1,4000,Gross Product Sales,Revenue,Revenue
+2,4050,Rebates (Contra Revenue),Revenue,Revenue
+3,4060,Chargebacks (Contra Revenue),Revenue,Revenue
+4,4100,Contract Manufacturing Revenue,Revenue,Revenue
+5,5000,Cost of Goods Sold,Expense,COGS
+6,5100,Manufacturing Overhead,Expense,COGS
+7,6000,Research & Development,Expense,Operating Expense
+8,6100,Clinical Trials,Expense,Operating Expense
+9,6200,Sales & Marketing,Expense,Operating Expense
+10,6300,Regulatory & Compliance,Expense,Operating Expense
+11,6400,General & Administrative,Expense,Operating Expense

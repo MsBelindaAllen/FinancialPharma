@@ -1,0 +1,13 @@
+CustomerID,CustomerName,CustomerType,Region
+CUST001,AmeriHealth Distributors,Wholesaler,North America
+CUST002,WellCare Hospitals,Hospital Network,North America
+CUST003,EuroPharm GmbH,Wholesaler,Europe
+CUST004,AsiaMed Supply,Distributor,Asia Pacific
+CUST005,NorthStar Wholesalers,Wholesaler,North America
+CUST006,Sunrise Pharmacy Network,Pharmacy Network,North America
+CUST007,MetroCare Clinics,Clinic Network,North America
+CUST008,Pacific Rx Partners,Distributor,Asia Pacific
+CUST009,GreenLeaf Specialty,Specialty Pharmacy,North America
+CUST010,CurePoint Providers,Provider Network,Europe
+CUST011,Apex Medical Group,Provider Group,North America
+CUST012,GlobalHealth Distributors,Wholesaler,Europe
